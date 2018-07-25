@@ -2,7 +2,7 @@
 ## 一. 接口说明
 * [API Call Description](https://github.com/bitforexapi/API_Doc_en/wiki/API-Call-Description)
 * [parameter description](https://github.com/bitforexapi/API_Doc_en/wiki/parameter-description)
-* [返回值格式说明](https://github.com/bitforexapi/API_Docs/wiki/返回值格式说明)
+* [Return value format description](https://github.com/bitforexapi/API_Docs/wiki/Return-value-format-description)
 * [异常代码说明](https://github.com/bitforexapi/API_Docs/wiki/异常代码说明)
 ## 二. 币币交易相关接口
 * [Symbol信息](https://github.com/bitforexapi/API_Docs/wiki/Symbol信息)
