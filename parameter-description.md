@@ -8,7 +8,7 @@
    - ……
 
 1. **symbol Transaction pair type**
-   ##### spot symbol（The details are explained [Symbol信息](https://github.com/bitforexapi/API_Docs/wiki/Symbol信息)）
+   ##### spot symbol（The details are explained [Symbol Information](https://github.com/bitforexapi/API_Docs/wiki/Symbol-Information)）
    - coin-usdt-btc　   
    - coin-usdt-eth　  
    - coin-usdt-ltc　  
