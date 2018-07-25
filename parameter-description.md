@@ -1,0 +1,17 @@
+
+1. **currency  Digital currency currency code**   
+   - btc    
+   - eth 　
+   - ltc 　
+   - etc 　
+   - bch 　
+   - ……
+
+1. **symbol Transaction pair type**
+   ##### spot symbol（The details are explained [Symbol信息](https://github.com/bitforexapi/API_Docs/wiki/Symbol信息)）
+   - coin-usdt-btc　   
+   - coin-usdt-eth　  
+   - coin-usdt-ltc　  
+   - coin-usdt-etc　  
+   - coin-usdt-bch　  
+   - ……
