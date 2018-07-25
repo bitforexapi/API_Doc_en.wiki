@@ -1,5 +1,5 @@
 
-| 错误代码 | 描述 |
+| Error code | Description |
 | --- | --- |
 | 1000 | System Error |
 | 1001 | No right to Access |
