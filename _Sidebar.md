@@ -4,8 +4,8 @@
 * [parameter description](https://github.com/bitforexapi/API_Doc_en/wiki/parameter-description)
 * [Return value format description](https://github.com/bitforexapi/API_Doc_en/wiki/Return-value-format-description)
 * [Error code description](https://github.com/bitforexapi/API_Doc_en/wiki/Error-code-description)
-## 二. 币币交易相关接口
-* [Symbol信息](https://github.com/bitforexapi/API_Docs/wiki/Symbol信息)
+## 二. REST API for SPOT
+* [Symbol Information](https://github.com/bitforexapi/API_Docs/wiki/Symbol信息)
 * [Ticker信息](https://github.com/bitforexapi/API_Docs/wiki/Ticker信息)
 * [深度信息](https://github.com/bitforexapi/API_Docs/wiki/深度信息)
 * [成交记录信息](https://github.com/bitforexapi/API_Docs/wiki/成交记录信息)
