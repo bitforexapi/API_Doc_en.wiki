@@ -1,10 +1,10 @@
 # REST API
-## 一. Interface Description
+## 一. API Description
 * [API Call Description](https://github.com/bitforexapi/API_Doc_en/wiki/API-Call-Description)
 * [parameter description](https://github.com/bitforexapi/API_Doc_en/wiki/parameter-description)
 * [Return value format description](https://github.com/bitforexapi/API_Doc_en/wiki/Return-value-format-description)
 * [Error code description](https://github.com/bitforexapi/API_Doc_en/wiki/Error-code-description)
-## 二. REST API for SPOT
+## 二. API for SPOT
 * [Symbol Information](https://github.com/bitforexapi/API_Doc_en/wiki/Symbol-Information)
 * [Ticker Information](https://github.com/bitforexapi/API_Doc_en/wiki/Ticker-Information)
 * [Depth information](https://github.com/bitforexapi/API_Doc_en/wiki/Depth-information)
