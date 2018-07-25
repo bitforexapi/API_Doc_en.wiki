@@ -1,5 +1,5 @@
 # REST API
-## 一. 接口说明
+## 一. Interface Description
 * [API Call Description](https://github.com/bitforexapi/API_Doc_en/wiki/API-Call-Description)
 * [parameter description](https://github.com/bitforexapi/API_Doc_en/wiki/parameter-description)
 * [Return value format description](https://github.com/bitforexapi/API_Doc_en/wiki/Return-value-format-description)
