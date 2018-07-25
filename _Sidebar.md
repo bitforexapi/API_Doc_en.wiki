@@ -3,7 +3,7 @@
 * [API Call Description](https://github.com/bitforexapi/API_Doc_en/wiki/API-Call-Description)
 * [parameter description](https://github.com/bitforexapi/API_Doc_en/wiki/parameter-description)
 * [Return value format description](https://github.com/bitforexapi/API_Doc_en/wiki/Return-value-format-description)
-* [异常代码说明](https://github.com/bitforexapi/API_Docs/wiki/异常代码说明)
+* [Error code description](https://github.com/bitforexapi/API_Doc_en/wiki/Error-code-description)
 ## 二. 币币交易相关接口
 * [Symbol信息](https://github.com/bitforexapi/API_Docs/wiki/Symbol信息)
 * [Ticker信息](https://github.com/bitforexapi/API_Docs/wiki/Ticker信息)
