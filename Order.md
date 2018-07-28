@@ -2,7 +2,7 @@
 
 > Request method：POST
 
-> Ratelimit：50 req/10s，The transaction pairs are counted separately
+> Ratelimit：5 req/10s，The transaction pairs are counted separately
 
 > Parameters
 
