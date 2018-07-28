@@ -2,7 +2,7 @@
 
 > Request method：POST
 
-> Ratelimit：2 req/10s
+> Ratelimit：1 req/30s
 
 > Parameters
 
