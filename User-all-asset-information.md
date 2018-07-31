@@ -1,4 +1,4 @@
-> Interface address：https://www.bitforex.com/api/v1/fund/allAccount  
+> Interface address：https://api.bitforex.com/api/v1/fund/allAccount  
 
 > Request method：POST
 
@@ -15,7 +15,7 @@
 > Example
 ```
 # request
-POST https://www.bitforex.com/api/v1/fund/allAccount
+POST https://api.bitforex.com/api/v1/fund/allAccount
 # Response
 {
 	"success": true,
