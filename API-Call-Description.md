@@ -1,7 +1,7 @@
 >  Quote API uses Get mode and other APIs use Post mode.    
    For security reasons, API requests other than market APIs must be signed. A legitimate request consists of the following parts:
 
-   * Method request address or access server address：https://www.bitforex.com Followed by the method name, such as  https://www.bitforex.com/api/v1/fund/mainAccount?currency=btc.
+   * Method request address or access server address：https://api.bitforex.com Followed by the method name, such as  https://api.bitforex.com/api/v1/fund/mainAccount?currency=btc.
 
    * API access key (accessKey) accessKey in your requested APIKEY.
 
@@ -38,5 +38,5 @@
     2a0a848d76920a425190c5f2c509b45ef730956fac5331c79a988671223fd367
     
     # Finally sent to the server api request is：
-    https://www.bitforex.com/api/v1/trade/placeBuyOrder?accessKey=fd91cd9ba2cc78fed6bb40e0bcff29ba&amount=1&nonce=1501234567890&price=1000&symbol=coin-usd-eth&signData=2a0a848d76920a425190c5f2c509b45ef730956fac5331c79a988671223fd367
+    https://api.bitforex.com/api/v1/trade/placeBuyOrder?accessKey=fd91cd9ba2cc78fed6bb40e0bcff29ba&amount=1&nonce=1501234567890&price=1000&symbol=coin-usd-eth&signData=2a0a848d76920a425190c5f2c509b45ef730956fac5331c79a988671223fd367
         
