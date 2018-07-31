@@ -1,4 +1,4 @@
-> Interface address：https://www.bitforex.com/api/v1/trade/cancelOrder   
+> Interface address：https://api.bitforex.com/api/v1/trade/cancelOrder   
 
 > Request method：POST
 
@@ -17,7 +17,7 @@
 > Example
 ```
 # request
-POST https://www.bitforex.com/api/v1/trade/cancelOrder
+POST https://api.bitforex.com/api/v1/trade/cancelOrder
 # Response
 {
 	"success": true,
