@@ -63,3 +63,6 @@ POST https://api.bitforex.com/api/v1/trade/orderInfos
 | orderState | int | Order Status: 0 Not Closed, 1 Part Transaction, 2 All Transaction, 3 Partial Deal Canceled, 4 All Revoked |
 | tradeFee | double | Fees |
 | tradeType | double | Trading methods: 1 buy, 2 sell |
+
+> Note：
+The interface returns up to 100 records，completed records can only show three days early.
