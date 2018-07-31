@@ -1,4 +1,4 @@
-> Interface address：https://www.bitforex.com/api/v1/market/kline  
+> Interface address：https://api.bitforex.com/api/v1/market/kline  
 
 > Request method：GET
 
@@ -15,7 +15,7 @@
 > Example
 ```
 # request
-GET https://www.bitforex.com/api/v1/market/kline
+GET https://api.bitforex.com/api/v1/market/kline
 # Response
 {
 	"success": true,
