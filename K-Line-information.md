@@ -2,8 +2,6 @@
 
 > Request method：GET
 
-> Ratelimit：1 req/10s
-
 > Parameters
 
 | parameter name | Types | Is required | Defaults | Description |
