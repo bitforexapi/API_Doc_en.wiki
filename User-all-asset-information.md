@@ -2,8 +2,6 @@
 
 > Request method：POST
 
-> Ratelimit：1 req/30s
-
 > Parameters
 
 | parameter name | Types | Is required | Defaults | Description |
