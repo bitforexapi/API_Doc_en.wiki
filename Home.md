@@ -19,3 +19,4 @@
 * [Cancle all orders](https://github.com/bitforexapi/API_Doc_en/wiki/Cancle-all-orders)
 * [Order information](https://github.com/bitforexapi/API_Doc_en/wiki/Order-information)
 * [Muliti order information](https://github.com/bitforexapi/API_Doc_en/wiki/Muliti-order-information)
+* [Search Order Information](https://github.com/bitforexapi/API_Doc_en/wiki/Search-Order-Information)
