@@ -2,7 +2,7 @@
 
 > Request method：GET
 
-> Ratelimit：1 req/10s
+> Ratelimit：5 req/10s
 
 > Parameters
 
