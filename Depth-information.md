@@ -1,4 +1,4 @@
-> Interface address：https://www.bitforex.com/api/v1/market/depth  
+> Interface address：https://api.bitforex.com/api/v1/market/depth  
 
 > Request method：GET
 
@@ -14,7 +14,7 @@
 > Example
 ```
 # request
-GET https://www.bitforex.com/api/v1/market/depth
+GET https://api.bitforex.com/api/v1/market/depth
 # Response
 {
 	"success": true,
