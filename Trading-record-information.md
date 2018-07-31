@@ -1,4 +1,4 @@
-> Interface address：https://www.bitforex.com/api/v1/market/trades  
+> Interface address：https://api.bitforex.com/api/v1/market/trades  
 
 > Request method：GET
 
@@ -14,7 +14,7 @@
 > Example
 ```
 # request
-GET https://www.bitforex.com/api/v1/market/trades
+GET https://api.bitforex.com/api/v1/market/trades
 # Response
 {
 	"success": true,
