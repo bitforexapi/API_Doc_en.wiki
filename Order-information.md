@@ -41,6 +41,7 @@ POST https://api.bitforex.com/api/v1/trade/orderInfo
 | symbol | String | Transaction pairs such as coin-usd-btc, coin-usd-eth, etc. |
 | avgPrice | double | Average transaction price |
 | createTime | long | Order creation time |
+| lastTime| long | last update time |
 | dealAmount | double | The number of transactions |
 | orderAmount | double | Order quantity |
 | orderId | long | Order ID |
